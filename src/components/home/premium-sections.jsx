@@ -5,12 +5,9 @@ import {
     FiArrowRight,
     FiArrowUpRight,
     FiCheck,
-    FiClock,
     FiLayers,
-    FiMapPin,
     FiMessageCircle,
     FiPenTool,
-    FiShield,
     FiTool,
     FiZap
 } from "react-icons/fi";
@@ -27,9 +24,7 @@ import {
     FaqItem,
     FaqWrap,
     FinalCta,
-    HeroContent,
-    HeroTrust,
-    HeroVisual,
+    HeroPanel,
     HeroWrap,
     MarqueeWrap,
     PillButton,
@@ -53,49 +48,26 @@ export const HomeHero = () => {
 
     return (
         <HeroWrap>
-            <Container>
-                <Row className="align-items-center">
-                    <Col lg={6}>
-                        <HeroContent>
-                            <Eyebrow $light>{t("3D printing · Laser engraving · Bavaria")}</Eyebrow>
-                            <h1>
-                                {t("Your idea,")} <em>{t("crafted")}</em> {t("into something you can hold.")}
-                            </h1>
-                            <p>
-                                {t("Lamps, personalised gifts, trophies and spare parts—designed with you and made to order in our workshop in Vaterstetten near Munich.")}
-                            </p>
-                            <div className="hero-actions">
-                                <Link href="/shop" passHref>
-                                    <PillButton>{t("Explore the collection")} <FiArrowRight/></PillButton>
-                                </Link>
-                                <Link href="/contact" passHref>
-                                    <PillButton variant="ghost">{t("Start a custom project")}</PillButton>
-                                </Link>
-                            </div>
-                            <HeroTrust>
-                                <li><FiShield/>{t("Fixed price before production")}</li>
-                                <li><FiClock/>{t("Reply within 24 h on working days")}</li>
-                                <li><FiMapPin/>{t("Pickup in Vaterstetten")}</li>
-                            </HeroTrust>
-                        </HeroContent>
-                    </Col>
-                    <Col lg={6}>
-                        <HeroVisual>
-                            <div className="hero-main">
-                                <img src="/images/products/lamp-pattern.jpg" alt={t("Asanoha pattern lamp made with 3D printing")}/>
-                            </div>
-                            <div className="hero-badge">
-                                <strong>100%</strong>
-                                <small>{t("Made in Bavaria")}</small>
-                            </div>
-                            <div className="hero-card">
-                                <img src="/images/products/woodsign-1.jpg" alt={t("Engraved wooden sign")}/>
-                                <span>{t("Laser-engraved, made personal")}</span>
-                            </div>
-                        </HeroVisual>
-                    </Col>
-                </Row>
-            </Container>
+            <Link href="/collection/lamps" passHref>
+                <HeroPanel $focus="center 40%">
+                    <img src="/images/products/lamp-pattern.jpg" alt={t("Asanoha pattern lamp made with 3D printing")}/>
+                    <div>
+                        <span className="kicker">{t("Lamps & Lighting")}</span>
+                        <h1>{t("Light, printed in Bavaria")}</h1>
+                        <span className="cta">{t("Shop lamps")}</span>
+                    </div>
+                </HeroPanel>
+            </Link>
+            <Link href="/collection/laser" passHref>
+                <HeroPanel $focus="center 35%">
+                    <img src="/images/products/woodsign-1.jpg" alt={t("Engraved wooden sign")}/>
+                    <div>
+                        <span className="kicker">{t("Laser Engraving")}</span>
+                        <h2>{t("Your words, engraved for good")}</h2>
+                        <span className="cta">{t("Shop engraving")}</span>
+                    </div>
+                </HeroPanel>
+            </Link>
         </HeroWrap>
     );
 };

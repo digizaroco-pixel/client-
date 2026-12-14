@@ -166,7 +166,7 @@ export const HomeBudget = ({products = []}) => {
                                 <BudgetCard>
                                     <div className="head">
                                         <span className="range">{t(label)}</span>
-                                        <span className="count">{matching.length} {t("pieces")}</span>
+                                        <span className="count">{matching.length} {t(matching.length === 1 ? "piece" : "pieces")}</span>
                                     </div>
                                     <ul>
                                         {featured.map((product) => (
@@ -234,7 +234,7 @@ export const HomeOccasions = ({products = []}) => {
                                         <img src={image} alt={t(title)} loading="lazy"/>
                                     </div>
                                     <h3>{t(title)}</h3>
-                                    {count > 0 && <span>{count} {t("pieces")}</span>}
+                                    {count > 0 && <span>{count} {t(count === 1 ? "piece" : "pieces")}</span>}
                                 </OccasionTile>
                             </Link>
                         );

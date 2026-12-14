@@ -396,6 +396,7 @@ const german = {
     "Every piece is made to order and can be personalised—whatever you want to spend.": "Jedes Stück wird auf Bestellung gefertigt und lässt sich personalisieren – ganz gleich, wie viel Sie ausgeben möchten.",
     "All gifts": "Alle Geschenke",
     "pieces": "Stücke",
+    "piece": "Stück",
     "Shop by occasion": "Nach Anlass shoppen",
     "Made for the": "Gemacht für die",
     "moments that matter": "besonderen Momente",
@@ -403,7 +404,11 @@ const german = {
     "Lookbook": "Lookbook",
     "Fresh from": "Frisch aus",
     "the workshop": "der Werkstatt",
-    "A glimpse of the pieces we have made recently—each one printed or engraved in Vaterstetten.": "Ein Einblick in Stücke, die wir zuletzt gefertigt haben – jedes in Vaterstetten gedruckt oder graviert."
+    "A glimpse of the pieces we have made recently—each one printed or engraved in Vaterstetten.": "Ein Einblick in Stücke, die wir zuletzt gefertigt haben – jedes in Vaterstetten gedruckt oder graviert.",
+    "Light, printed in Bavaria": "Licht, gedruckt in Bayern",
+    "Shop lamps": "Lampen entdecken",
+    "Your words, engraved for good": "Ihre Worte, für immer graviert",
+    "Shop engraving": "Gravuren entdecken"
 };
 
 const english = Object.fromEntries(
