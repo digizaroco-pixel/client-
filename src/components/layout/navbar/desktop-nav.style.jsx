@@ -60,9 +60,13 @@ export const SubMenu = styled.ul`
   position: absolute;
   z-index: 2;
   text-align: left;
-  min-width: 205px;
-  left: auto;
-  box-shadow: 0 0 3.76px 0.24px rgba(0, 0, 0, 0.15);
+  min-width: 230px;
+  left: -20px;
+  padding: 10px 0;
+  list-style: none;
+  border-radius: 16px;
+  border: 1px solid ${themeGet('colors.sand')};
+  box-shadow: 0 24px 50px rgba(28, 25, 22, 0.12);
   transform-style: preserve-3d;
   transform: rotateX(-75deg);
   transform-origin: 0 0;
@@ -76,10 +80,10 @@ export const SubMenu = styled.ul`
     a {
       display: block;
       line-height: 19px;
-      padding: 10px 0 10px 20px;
-      border-bottom: 1px solid ${themeGet('colors.borderLight')};
-      height: 40px;
-      color: ${themeGet('colors.black')};
+      padding: 10px 24px;
+      height: auto;
+      color: ${themeGet('colors.heading')};
+      font-size: 14px;
 
       &:hover {
         color: ${themeGet('colors.primary')};
@@ -91,6 +95,45 @@ export const SubMenu = styled.ul`
 export const NavbarWrap = styled.div`
   ${color};
   position: relative;
+
+  ${({$inline}) => $inline && css`
+    ${NavList} > li {
+      & + li {
+        margin-left: 34px;
+      }
+
+      > a {
+        position: relative;
+        line-height: 44px;
+        color: ${themeGet("colors.heading")} !important;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+
+        &:after {
+          content: "";
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: 6px;
+          height: 1px;
+          background: ${themeGet("colors.primary")};
+          transform: scaleX(0);
+          transform-origin: left;
+          transition: transform 0.35s ease;
+        }
+      }
+
+      &:hover > a,
+      &.active > a {
+        color: ${themeGet("colors.primary")} !important;
+
+        &:after {
+          transform: scaleX(1);
+        }
+      }
+    }
+  `}
 
   ${NavList} {
     & > li {

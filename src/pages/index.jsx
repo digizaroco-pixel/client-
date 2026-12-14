@@ -2,7 +2,6 @@ import Head from "next/head";
 import Layout from "@components/layout";
 import settings from "@data/settings.json";
 import LatestBlog from "@components/blog/posts";
-import Promotions from "@components/promotions";
 import {ProductsTab} from "@components/product/feed";
 import {client, blogsQuery, productsQuery, collectionsQuery} from "@graphql";
 import {getLocalCollections, getLocalProductEdges, getLocalProducts, hasShopifyCredentials} from "@utils/local-products";
@@ -19,6 +18,13 @@ import {
     HomeSpotlight,
     HomeWorkshop
 } from "@components/home/premium-sections";
+import {
+    HomeBudget,
+    HomeLookbook,
+    HomeManifesto,
+    HomeOccasions,
+    HomePersonalise
+} from "@components/home/premium-extras";
 
 const Home = ({blogs, products}) => {
     const t = useTranslate();
@@ -40,15 +46,23 @@ const Home = ({blogs, products}) => {
 
             <ProductsTab products={products} limit={8}/>
 
+            <HomeManifesto/>
+
             <HomeSpotlight products={products}/>
 
             <HomeServices/>
 
+            <HomePersonalise/>
+
+            <HomeBudget products={products}/>
+
             <HomeAudiences/>
 
-            <Promotions/>
+            <HomeOccasions products={products}/>
 
             <HomeProcess/>
+
+            <HomeLookbook products={products}/>
 
             <HomeWorkshop/>
 

@@ -3,6 +3,7 @@ import { useState } from "react";
 import PropTypes from "prop-types";
 import { useIsLoggedIn } from "@hooks";
 import Logo from "@components/ui/logo";
+import {DesktopNavbar} from "@components/layout/navbar";
 import { useSelector } from "react-redux";
 import { Col, Container, Row } from "@bootstrap";
 import { HiOutlineShoppingBag } from "react-icons/hi";
@@ -44,7 +45,7 @@ const HeaderBottom = ({
             </HeaderActionBtn>
           </Col>
 
-          <Col xs={5} lg={3} className="text-center text-lg-left">
+          <Col xs={5} lg={2} className="text-center text-lg-left">
             <Logo className="logo--desktop" />
 
             <Logo
@@ -70,7 +71,11 @@ const HeaderBottom = ({
             </HeaderAction>
           </Col>
 
-          <Col xs={8} lg={9} className="d-none d-lg-block">
+          <Col lg={8} className="d-none d-lg-block">
+            <DesktopNavbar inline/>
+          </Col>
+
+          <Col lg={2} className="d-none d-lg-block">
             <HeaderAction>
               <ActionItem>
                 <HeaderActionBtn onClick={() => onSearchBoxHandler()}>
