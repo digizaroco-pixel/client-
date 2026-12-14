@@ -9,9 +9,14 @@ export const SectionText = styled.p`
 `
 
 export const Title = styled.h2`
-  font-size: 36px;
-  margin-bottom: 15px;
-  font-weight: ${themeGet('fontWeights.heading')};
+  font-size: 44px;
+  line-height: 1.12;
+  margin-bottom: 16px;
+  font-weight: 500;
+
+  ${devices.sm} {
+    font-size: 32px;
+  }
 `
 
 export const SectionTitleWrap = styled.div`

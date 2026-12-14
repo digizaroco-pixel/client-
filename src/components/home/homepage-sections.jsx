@@ -1,12 +1,10 @@
 import {Col, Container, Row} from "@bootstrap";
 import {FiEdit3, FiMapPin, FiPackage} from "react-icons/fi";
-import Button from "@components/ui/button";
 import SectionTitle from "@components/ui/section-title";
 import {useTranslate} from "@utils/i18n";
 import {
     ProcessCard,
     ProcessSection,
-    ProjectCallout,
     PromiseItem,
     PromiseStrip
 } from "./homepage-sections.style";
@@ -76,7 +74,7 @@ export const HomeProcess = () => {
             <Container>
                 <SectionTitle
                     align="center"
-                    mb={42}
+                    mb={60}
                     title={t("From first idea to finished piece")}
                     content={t("A clear, personal process—agreed with you at every step.")}
                 />
@@ -91,22 +89,6 @@ export const HomeProcess = () => {
                         </Col>
                     ))}
                 </Row>
-                <ProjectCallout>
-                    <div>
-                        <h3>{t("Have a project in mind?")}</h3>
-                        <p>{t("Tell us what you are looking for—we will help you plan it.")}</p>
-                    </div>
-                    <Button
-                        tag="a"
-                        href="/contact"
-                        bg="primary"
-                        color="white"
-                        hvrBg="white"
-                        hvrColor="primary"
-                    >
-                        {t("Discuss your project")}
-                    </Button>
-                </ProjectCallout>
             </Container>
         </ProcessSection>
     );

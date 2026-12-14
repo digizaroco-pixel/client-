@@ -11,6 +11,7 @@
   "dependencies": {
     "@bootstrap-styled/provider": "^2.0.3",
     "@bootstrap-styled/v4": "^3.4.0",
+    "@fontsource/fraunces": "^4.5.11",
     "@fontsource/montserrat": "^4.4.5",
     "@fontsource/open-sans": "^4.4.5",
     "@fontsource/raleway": "^4.4.5",

@@ -110,12 +110,13 @@ export const HeaderTopSetLanCurr = styled.div`
 `
 
 export const HeaderTopMessage = styled.p`
-  font-size: 14px;
-  font-weight: 300;
+  font-size: 11px;
+  font-weight: 600;
   margin-bottom: 0;
-  font-style: italic;
-  color: ${themeGet("colors.primary")};
-  font-family: ${themeGet("fonts.heading")};
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: ${themeGet("colors.gold")};
+  font-family: ${themeGet("fonts.body")};
 `
 
 export const HeaderTopWrap = styled.div`
