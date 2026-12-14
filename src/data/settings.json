@@ -1,0 +1,23 @@
+{
+  "title": "FormWerk 3D | 3D-Druck & Lasergravur",
+  "description": "Custom 3D printing and laser engraving from Vaterstetten near Munich.",
+  "languages": [
+    {"value": "de", "label": "Deutsch"},
+    {"value": "en", "label": "English"}
+  ],
+
+  "currencies": [
+    {"value": "eur", "label": "EUR"}
+  ],
+
+  "countries": [
+    {"value": "de", "label": "Deutschland"},
+    {"value": "at", "label": "Österreich"},
+    {"value": "ch", "label": "Schweiz"},
+    {"value": "us", "label": "United States"}
+  ],
+
+  "state": [
+    {"value": "bavaria", "label": "Bayern"}
+  ]
+}

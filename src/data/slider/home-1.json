@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "subtitle": "MADE IN BAVARIA",
+    "title": "Objects with character",
+    "content": "Small-batch 3D prints and custom laser engraving, crafted locally in Bavaria.",
+    "thumb": "/images/products/lamp-pattern.jpg"
+  },
+  {
+    "id": 2,
+    "subtitle": "PERSONALISED GIFTS",
+    "title": "A gift made personal",
+    "content": "Names and meaningful messages, crafted into keepsakes to treasure.",
+    "thumb": "/images/products/keychain-1.jpg"
+  }
+]

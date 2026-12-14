@@ -1,0 +1,780 @@
+[
+  {
+    "id": "lamp-pattern",
+    "cat": "lamps gifts home",
+    "tag": "3D PRINT",
+    "n_en": "Asanoha pattern lamp",
+    "n_de": "Asanoha-Musterlampe",
+    "d_en": "Japanese hemp-leaf pattern that throws a warm star-shaped glow. LED and cable included. Your colours.",
+    "d_de": "Japanisches Hanfblatt-Muster, das ein warmes Sternenlicht wirft. Inkl. LED und Kabel. In Ihren Farben.",
+    "variants": [
+      {
+        "en": "Small 20 cm",
+        "de": "Klein 20 cm",
+        "p": 45
+      },
+      {
+        "en": "Standard 25 cm",
+        "de": "Standard 25 cm",
+        "p": 55
+      },
+      {
+        "en": "Large 30 cm",
+        "de": "Groß 30 cm",
+        "p": 65
+      }
+    ],
+    "text": false,
+    "img": "lamp-pattern"
+  },
+  {
+    "id": "lamp-stand",
+    "cat": "lamps home",
+    "tag": "3D PRINT",
+    "n_en": "Gold stand table lamp",
+    "n_de": "Tischlampe mit Goldgestell",
+    "d_en": "White shade on a four-legged gold stand. Modern, light and available in any colour combination.",
+    "d_de": "Weißer Schirm auf viergliedrigem Goldgestell. Modern, leicht und in jeder Farbkombination möglich.",
+    "variants": [
+      {
+        "en": "Standard 30 cm",
+        "de": "Standard 30 cm",
+        "p": 55
+      },
+      {
+        "en": "Tall 40 cm",
+        "de": "Hoch 40 cm",
+        "p": 85
+      }
+    ],
+    "text": false,
+    "img": "lamp-stand"
+  },
+  {
+    "id": "trophy",
+    "cat": "club gifts business",
+    "tag": "3D PRINT",
+    "n_en": "Personalised trophy",
+    "n_de": "Personalisierter Pokal",
+    "d_en": "Silver-look cup with a printed name plate. Text, sport and colours of your choice. Clubs: 10+ pieces −15%.",
+    "d_de": "Pokal in Silberoptik mit gedrucktem Namensschild. Text, Sportart und Farben nach Wunsch. Vereine: ab 10 Stück −15 %.",
+    "variants": [
+      {
+        "en": "Small 12 cm",
+        "de": "Klein 12 cm",
+        "p": 19
+      },
+      {
+        "en": "Standard 18 cm",
+        "de": "Standard 18 cm",
+        "p": 27
+      },
+      {
+        "en": "Large 25 cm",
+        "de": "Groß 25 cm",
+        "p": 35
+      }
+    ],
+    "text": true,
+    "img": "trophy"
+  },
+  {
+    "id": "reaper",
+    "cat": "seasonal gifts",
+    "tag": "3D PRINT",
+    "n_en": "Grim Reaper figure",
+    "n_de": "Sensenmann-Figur",
+    "d_en": "Multi-colour figure with glowing orange eyes. A Halloween classic or a gift for fans.",
+    "d_de": "Mehrfarbige Figur mit leuchtend orangen Augen. Halloween-Klassiker oder Geschenk für Fans.",
+    "variants": [
+      {
+        "en": "Small 10 cm",
+        "de": "Klein 10 cm",
+        "p": 25
+      },
+      {
+        "en": "Standard 15 cm",
+        "de": "Standard 15 cm",
+        "p": 32
+      },
+      {
+        "en": "Large 20 cm",
+        "de": "Groß 20 cm",
+        "p": 39
+      }
+    ],
+    "text": false,
+    "img": "reaper"
+  },
+  {
+    "id": "pumpkin",
+    "cat": "seasonal gifts",
+    "tag": "3D PRINT",
+    "n_en": "Spooky pumpkin",
+    "n_de": "Gruseliger Kürbis",
+    "d_en": "Detailed pumpkin, hollow so a LED tea light fits inside. Orange or any colour.",
+    "d_de": "Detaillierter Kürbis, hohl für ein LED-Teelicht. In Orange oder jeder Farbe.",
+    "variants": [
+      {
+        "en": "Small 8 cm",
+        "de": "Klein 8 cm",
+        "p": 18
+      },
+      {
+        "en": "Standard 12 cm",
+        "de": "Standard 12 cm",
+        "p": 23
+      },
+      {
+        "en": "Large 16 cm",
+        "de": "Groß 16 cm",
+        "p": 29
+      }
+    ],
+    "text": false,
+    "img": "pumpkin"
+  },
+  {
+    "id": "bayern-coaster",
+    "cat": "home gifts regional",
+    "tag": "3D PRINT",
+    "n_en": "Bavaria coaster",
+    "n_de": "Bayern-Untersetzer",
+    "d_en": "Blue-white Freistaat Bayern coaster, 10 cm, two-colour print. Perfect souvenir.",
+    "d_de": "Blau-weißer Freistaat-Bayern-Untersetzer, 10 cm, zweifarbig gedruckt. Das perfekte Mitbringsel.",
+    "variants": [
+      {
+        "en": "Single",
+        "de": "Einzeln",
+        "p": 6
+      },
+      {
+        "en": "Set of 4",
+        "de": "4er-Set",
+        "p": 22
+      }
+    ],
+    "text": false,
+    "img": "bayern-coaster"
+  },
+  {
+    "id": "slate-coaster",
+    "cat": "laser gifts home business",
+    "tag": "LASER",
+    "n_en": "Engraved slate coaster",
+    "n_de": "Gravierter Schieferuntersetzer",
+    "d_en": "Natural slate, laser-engraved with your logo, name or motif. Ideal for companies and teams. Send your logo by email after ordering.",
+    "d_de": "Naturschiefer, per Laser graviert mit Logo, Name oder Motiv. Ideal für Firmen und Teams. Ihr Logo senden Sie nach der Bestellung per E-Mail.",
+    "variants": [
+      {
+        "en": "Single",
+        "de": "Einzeln",
+        "p": 10
+      },
+      {
+        "en": "Set of 4",
+        "de": "4er-Set",
+        "p": 36
+      },
+      {
+        "en": "Set of 6",
+        "de": "6er-Set",
+        "p": 52
+      }
+    ],
+    "text": true,
+    "img": "slate-coaster"
+  },
+  {
+    "id": "glass",
+    "cat": "laser gifts home",
+    "tag": "LASER",
+    "n_en": "Engraved glass",
+    "n_de": "Graviertes Glas",
+    "d_en": "Drinking glass with a laser-engraved motif, text or mountain scene. A gift that lasts.",
+    "d_de": "Trinkglas mit lasergraviertem Motiv, Text oder Bergpanorama. Ein Geschenk, das bleibt.",
+    "variants": [
+      {
+        "en": "Your own glass",
+        "de": "Auf Ihrem Glas",
+        "p": 9
+      },
+      {
+        "en": "Glass included",
+        "de": "Glas inklusive",
+        "p": 16
+      },
+      {
+        "en": "Set of 2 glasses",
+        "de": "2er-Set Gläser",
+        "p": 30
+      }
+    ],
+    "text": true,
+    "img": "glass"
+  },
+  {
+    "id": "rack",
+    "cat": "home tools",
+    "tag": "3D PRINT",
+    "n_en": "Modular bottle rack",
+    "n_de": "Modulares Flaschenregal",
+    "d_en": "Stackable 3D-printed frames with wooden dowels. Grow it module by module for water, wine or beer.",
+    "d_de": "Stapelbare 3D-gedruckte Rahmen mit Holzstäben. Modulweise erweiterbar für Wasser, Wein oder Bier.",
+    "variants": [
+      {
+        "en": "1 module",
+        "de": "1 Modul",
+        "p": 32
+      },
+      {
+        "en": "3 modules",
+        "de": "3 Module",
+        "p": 89
+      }
+    ],
+    "text": false,
+    "img": "rack"
+  },
+  {
+    "id": "crate",
+    "cat": "home tools kids",
+    "tag": "3D PRINT",
+    "n_en": "Mini crate organiser",
+    "n_de": "Mini-Kasten-Organizer",
+    "d_en": "Sturdy crate with dividers and grip openings for tools, screws, craft supplies or toys.",
+    "d_de": "Stabiler Kasten mit Trennwänden und Grifföffnungen für Werkzeug, Schrauben, Bastelmaterial oder Spielzeug.",
+    "variants": [
+      {
+        "en": "Small",
+        "de": "Klein",
+        "p": 12
+      },
+      {
+        "en": "Medium",
+        "de": "Mittel",
+        "p": 17
+      },
+      {
+        "en": "Large",
+        "de": "Groß",
+        "p": 24
+      }
+    ],
+    "text": false,
+    "img": "crate"
+  },
+  {
+    "id": "woodsign",
+    "cat": "laser gifts home business",
+    "tag": "LASER",
+    "n_en": "Engraved wooden sign",
+    "n_de": "Gravierte Holztafel",
+    "d_en": "Wooden sign or name plate, laser-engraved with your text, family name or motif.",
+    "d_de": "Holztafel oder Namensschild, per Laser graviert mit Ihrem Text, Familiennamen oder Motiv.",
+    "variants": [
+      {
+        "en": "Small (up to 15 cm)",
+        "de": "Klein (bis 15 cm)",
+        "p": 8
+      },
+      {
+        "en": "Large (up to 30 cm)",
+        "de": "Groß (bis 30 cm)",
+        "p": 18
+      }
+    ],
+    "text": true,
+    "emo": "🪵"
+  },
+  {
+    "id": "ownitem",
+    "cat": "laser business gifts",
+    "tag": "LASER",
+    "n_en": "Engraving on your own item",
+    "n_de": "Gravur auf Ihrem Gegenstand",
+    "d_en": "Bring or send your item (glass, slate, wood, acrylic) and we engrave your text or logo. Please send a photo and measurements first.",
+    "d_de": "Bringen oder senden Sie Ihren Gegenstand (Glas, Schiefer, Holz, Acryl), wir gravieren Ihren Text oder Ihr Logo. Bitte vorab Foto und Maße senden.",
+    "variants": [
+      {
+        "en": "Text / name",
+        "de": "Text / Name",
+        "p": 6
+      },
+      {
+        "en": "Logo or photo",
+        "de": "Logo oder Foto",
+        "p": 12
+      }
+    ],
+    "text": true,
+    "emo": "🔆"
+  },
+  {
+    "id": "keychain",
+    "cat": "gifts kids students",
+    "tag": "3D PRINT",
+    "n_en": "Custom keychain",
+    "n_de": "Schlüsselanhänger nach Wunsch",
+    "d_en": "Your name, a shape or a tiny logo. Lightweight and sturdy, lots of colours.",
+    "d_de": "Ihr Name, eine Form oder ein kleines Logo. Leicht, stabil und in vielen Farben.",
+    "variants": [
+      {
+        "en": "Name only",
+        "de": "Nur Name",
+        "p": 3
+      },
+      {
+        "en": "Name + shape or logo",
+        "de": "Name + Form oder Logo",
+        "p": 5
+      }
+    ],
+    "text": true,
+    "emo": "🔑"
+  },
+  {
+    "id": "bookmark",
+    "cat": "kids students gifts",
+    "tag": "3D PRINT",
+    "n_en": "3D bookmark",
+    "n_de": "3D-Lesezeichen",
+    "d_en": "A bookmark with your motif, perfect for readers and pocket-money gifts.",
+    "d_de": "Ein Lesezeichen mit Ihrem Motiv, ideal für Leseratten und als Mitbringsel.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 3
+      },
+      {
+        "en": "With name",
+        "de": "Mit Namen",
+        "p": 4
+      }
+    ],
+    "text": true,
+    "emo": "🔖"
+  },
+  {
+    "id": "fidget",
+    "cat": "kids students",
+    "tag": "3D PRINT",
+    "n_en": "Fidget toy / mini puzzle",
+    "n_de": "Fidget-Toy / Mini-Puzzle",
+    "d_en": "Satisfying small toys to fiddle with. Not suitable for children under 3.",
+    "d_de": "Kleine Spielereien zum Beschäftigen der Hände. Nicht für Kinder unter 3 Jahren geeignet.",
+    "variants": [
+      {
+        "en": "Fidget toy",
+        "de": "Fidget-Toy",
+        "p": 5
+      },
+      {
+        "en": "Mini puzzle",
+        "de": "Mini-Puzzle",
+        "p": 9
+      }
+    ],
+    "text": false,
+    "emo": "🧩"
+  },
+  {
+    "id": "namepuzzle",
+    "cat": "kids gifts",
+    "tag": "3D PRINT",
+    "n_en": "Name puzzle for kids",
+    "n_de": "Namens-Puzzle für Kinder",
+    "d_en": "Colourful letter blocks with the child's name. Not suitable for children under 3 (small parts).",
+    "d_de": "Bunte Buchstabenblöcke mit dem Namen des Kindes. Nicht für Kinder unter 3 Jahren geeignet (Kleinteile).",
+    "variants": [
+      {
+        "en": "Up to 5 letters",
+        "de": "Bis 5 Buchstaben",
+        "p": 12
+      },
+      {
+        "en": "Up to 8 letters",
+        "de": "Bis 8 Buchstaben",
+        "p": 18
+      }
+    ],
+    "text": true,
+    "emo": "🔤"
+  },
+  {
+    "id": "phonestand",
+    "cat": "tech students gifts",
+    "tag": "3D PRINT",
+    "n_en": "Phone stand",
+    "n_de": "Handyständer",
+    "d_en": "Stable stand for desk or bedside, fits phones and small tablets. Optional with name.",
+    "d_de": "Stabiler Ständer für Schreibtisch oder Nachttisch, passend für Handys und kleine Tablets. Optional mit Namen.",
+    "variants": [
+      {
+        "en": "Basic",
+        "de": "Einfach",
+        "p": 6
+      },
+      {
+        "en": "With name",
+        "de": "Mit Namen",
+        "p": 9
+      },
+      {
+        "en": "Foldable",
+        "de": "Klappbar",
+        "p": 14
+      }
+    ],
+    "text": true,
+    "emo": "📱"
+  },
+  {
+    "id": "phonecase",
+    "cat": "tech gifts",
+    "tag": "3D PRINT",
+    "n_en": "Custom-fit phone case",
+    "n_de": "Passgenaue Handyhülle",
+    "d_en": "Made for your exact phone model in rigid PETG or soft TPU. Please tell us the model.",
+    "d_de": "Gefertigt für Ihr genaues Handymodell in festem PETG oder weichem TPU. Bitte nennen Sie uns das Modell.",
+    "variants": [
+      {
+        "en": "Rigid (PETG)",
+        "de": "Fest (PETG)",
+        "p": 14
+      },
+      {
+        "en": "Soft (TPU)",
+        "de": "Weich (TPU)",
+        "p": 18
+      },
+      {
+        "en": "With name or pattern",
+        "de": "Mit Namen oder Muster",
+        "p": 24
+      }
+    ],
+    "text": true,
+    "emo": "📲"
+  },
+  {
+    "id": "organiser",
+    "cat": "students home",
+    "tag": "3D PRINT",
+    "n_en": "Pen holder & desk organiser",
+    "n_de": "Stiftehalter & Schreibtisch-Organizer",
+    "d_en": "Keep your desk tidy: pen cups, drawer inserts and multi-compartment organisers.",
+    "d_de": "Ordnung am Schreibtisch: Stiftebecher, Schubladeneinsätze und Organizer mit mehreren Fächern.",
+    "variants": [
+      {
+        "en": "Pen holder",
+        "de": "Stiftehalter",
+        "p": 10
+      },
+      {
+        "en": "Organiser",
+        "de": "Organizer",
+        "p": 18
+      },
+      {
+        "en": "Large set",
+        "de": "Großes Set",
+        "p": 30
+      }
+    ],
+    "text": false,
+    "emo": "✏️"
+  },
+  {
+    "id": "cableholder",
+    "cat": "tech students",
+    "tag": "3D PRINT",
+    "n_en": "Cable & headset holder",
+    "n_de": "Kabel- und Headset-Halter",
+    "d_en": "Clip-on or desk holders for cables, chargers and headphones.",
+    "d_de": "Klemm- oder Tischhalter für Kabel, Ladegeräte und Kopfhörer.",
+    "variants": [
+      {
+        "en": "Cable clips (set)",
+        "de": "Kabelclips (Set)",
+        "p": 4
+      },
+      {
+        "en": "Headset holder",
+        "de": "Headset-Halter",
+        "p": 9
+      }
+    ],
+    "text": false,
+    "emo": "🎧"
+  },
+  {
+    "id": "planter",
+    "cat": "garden home gifts",
+    "tag": "3D PRINT",
+    "n_en": "Planter",
+    "n_de": "Pflanzgefäß",
+    "d_en": "Pots and planters in modern shapes, with drainage if you like. Outdoor version in ASA.",
+    "d_de": "Töpfe und Pflanzgefäße in modernen Formen, auf Wunsch mit Drainage. Outdoor-Version in ASA.",
+    "variants": [
+      {
+        "en": "Small",
+        "de": "Klein",
+        "p": 8
+      },
+      {
+        "en": "Medium",
+        "de": "Mittel",
+        "p": 16
+      },
+      {
+        "en": "Large",
+        "de": "Groß",
+        "p": 28
+      }
+    ],
+    "text": false,
+    "emo": "🪴"
+  },
+  {
+    "id": "nameplate",
+    "cat": "gifts business home",
+    "tag": "3D PRINT",
+    "n_en": "Door sign / name plate",
+    "n_de": "Türschild / Namensschild",
+    "d_en": "Door signs, desk plates and house numbers, printed or engraved on request.",
+    "d_de": "Türschilder, Tischaufsteller und Hausnummern, gedruckt oder auf Wunsch graviert.",
+    "variants": [
+      {
+        "en": "Desk plate",
+        "de": "Tischschild",
+        "p": 8
+      },
+      {
+        "en": "Door sign",
+        "de": "Türschild",
+        "p": 15
+      },
+      {
+        "en": "House number / large sign",
+        "de": "Hausnummer / großes Schild",
+        "p": 28
+      }
+    ],
+    "text": true,
+    "emo": "🪧"
+  },
+  {
+    "id": "miniature",
+    "cat": "kids gifts seasonal",
+    "tag": "3D PRINT",
+    "n_en": "Mini figure / miniature",
+    "n_de": "Mini-Figur / Miniatur",
+    "d_en": "From your idea, drawing or painting to a small figure. Painting on request.",
+    "d_de": "Von Ihrer Idee, Zeichnung oder Ihrem Gemälde zur kleinen Figur. Bemalung auf Anfrage.",
+    "variants": [
+      {
+        "en": "Small (up to 8 cm)",
+        "de": "Klein (bis 8 cm)",
+        "p": 12
+      },
+      {
+        "en": "Medium (up to 15 cm)",
+        "de": "Mittel (bis 15 cm)",
+        "p": 25
+      }
+    ],
+    "text": false,
+    "emo": "🗿"
+  },
+  {
+    "id": "boardgame",
+    "cat": "games home",
+    "tag": "3D PRINT",
+    "n_en": "Board game insert",
+    "n_de": "Spielbox-Einsatz",
+    "d_en": "Custom organiser for your board game box. Send the game name or measurements.",
+    "d_de": "Maßgefertigter Organizer für Ihre Spielbox. Nennen Sie uns das Spiel oder die Maße.",
+    "variants": [
+      {
+        "en": "Small game",
+        "de": "Kleines Spiel",
+        "p": 18
+      },
+      {
+        "en": "Big box",
+        "de": "Große Box",
+        "p": 35
+      }
+    ],
+    "text": false,
+    "emo": "🎲"
+  },
+  {
+    "id": "sparepart",
+    "cat": "repair tools",
+    "tag": "3D PRINT",
+    "n_en": "Spare part / repair part",
+    "n_de": "Ersatzteil / Reparaturteil",
+    "d_en": "Broken knob, clip or cover? Send photos and measurements. Modelling time is billed at € 30/h on top if needed.",
+    "d_de": "Knopf, Clip oder Abdeckung kaputt? Senden Sie Fotos und Maße. Modellierzeit wird bei Bedarf mit 30 €/h berechnet.",
+    "variants": [
+      {
+        "en": "Simple part",
+        "de": "Einfaches Teil",
+        "p": 8
+      },
+      {
+        "en": "Complex part",
+        "de": "Komplexes Teil",
+        "p": 18
+      }
+    ],
+    "text": false,
+    "emo": "🔧"
+  },
+  {
+    "id": "caketopper",
+    "cat": "gifts wedding",
+    "tag": "3D PRINT",
+    "n_en": "Cake topper / table numbers",
+    "n_de": "Tortenfigur / Tischnummern",
+    "d_en": "For weddings, birthdays and baby showers, in your colours.",
+    "d_de": "Für Hochzeit, Geburtstag und Babyparty, in Ihren Farben.",
+    "variants": [
+      {
+        "en": "Table number",
+        "de": "Tischnummer",
+        "p": 4
+      },
+      {
+        "en": "Cake topper",
+        "de": "Tortenaufsatz",
+        "p": 9
+      },
+      {
+        "en": "10 table numbers",
+        "de": "10 Tischnummern",
+        "p": 35
+      }
+    ],
+    "text": true,
+    "emo": "💍"
+  },
+  {
+    "id": "pettag",
+    "cat": "gifts pets",
+    "tag": "3D PRINT",
+    "n_en": "Pet name tag",
+    "n_de": "Haustier-Anhänger",
+    "d_en": "Light, durable tag with name and phone number for dogs and cats.",
+    "d_de": "Leichter, robuster Anhänger mit Namen und Telefonnummer für Hund und Katze.",
+    "variants": [
+      {
+        "en": "Name",
+        "de": "Name",
+        "p": 6
+      },
+      {
+        "en": "Name + phone number",
+        "de": "Name + Telefonnummer",
+        "p": 8
+      }
+    ],
+    "text": true,
+    "emo": "🐾"
+  },
+  {
+    "id": "plantlabels",
+    "cat": "garden",
+    "tag": "3D PRINT",
+    "n_en": "Plant label set (6)",
+    "n_de": "Pflanzenschilder (6er-Set)",
+    "d_en": "Weather-resistant labels for herbs, vegetables and flowers.",
+    "d_de": "Wetterfeste Schilder für Kräuter, Gemüse und Blumen.",
+    "variants": [
+      {
+        "en": "Set of 6",
+        "de": "6er-Set",
+        "p": 7
+      },
+      {
+        "en": "Set of 12",
+        "de": "12er-Set",
+        "p": 12
+      }
+    ],
+    "text": true,
+    "emo": "🌱"
+  },
+  {
+    "id": "keyhooks",
+    "cat": "home gifts",
+    "tag": "3D PRINT",
+    "n_en": "Key hook board",
+    "n_de": "Schlüsselbrett",
+    "d_en": "Wall-mounted key organiser in your colours, with optional name.",
+    "d_de": "Schlüsselbrett zur Wandmontage in Ihren Farben, optional mit Namen.",
+    "variants": [
+      {
+        "en": "4 hooks",
+        "de": "4 Haken",
+        "p": 15
+      },
+      {
+        "en": "8 hooks",
+        "de": "8 Haken",
+        "p": 29
+      }
+    ],
+    "text": true,
+    "emo": "🗝️"
+  },
+  {
+    "id": "logocoasters",
+    "cat": "business gifts club",
+    "tag": "3D PRINT",
+    "n_en": "Logo coaster set",
+    "n_de": "Logo-Untersetzer-Set",
+    "d_en": "Your logo as a multi-colour 3D-printed coaster, ideal for teams, clubs and events. Send your logo by email.",
+    "d_de": "Ihr Logo als mehrfarbiger 3D-gedruckter Untersetzer, ideal für Teams, Vereine und Events. Logo bitte per E-Mail senden.",
+    "variants": [
+      {
+        "en": "10 pieces",
+        "de": "10 Stück",
+        "p": 39
+      },
+      {
+        "en": "25 pieces",
+        "de": "25 Stück",
+        "p": 85
+      }
+    ],
+    "text": false,
+    "emo": "🏢"
+  },
+  {
+    "id": "tokens",
+    "cat": "business club",
+    "tag": "3D PRINT",
+    "n_en": "Event tokens (25)",
+    "n_de": "Event-Münzen (25 Stück)",
+    "d_en": "Custom tokens for events, games, clubs and promotions, with your logo or text.",
+    "d_de": "Individuelle Münzen für Events, Spiele, Vereine und Aktionen, mit Ihrem Logo oder Text.",
+    "variants": [
+      {
+        "en": "25 tokens",
+        "de": "25 Münzen",
+        "p": 29
+      },
+      {
+        "en": "100 tokens",
+        "de": "100 Münzen",
+        "p": 89
+      }
+    ],
+    "text": false,
+    "emo": "🪙"
+  }
+]

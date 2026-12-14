@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Personalised keychains",
+    "content": "Custom names and short messages, made into everyday keepsakes.",
+    "thumb": "/images/products/keychain-1.jpg",
+    "slug": "/product/keychain",
+    "align": "left"
+  },
+  {
+    "id": 2,
+    "title": "Engraving on your own item",
+    "content": "Make wood, glass or slate personal with a name, message or motif.",
+    "thumb": "/images/products/ownitem-3.jpg",
+    "slug": "/product/ownitem",
+    "align": "left"
+  }
+]

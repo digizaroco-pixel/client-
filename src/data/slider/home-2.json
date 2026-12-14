@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "subtitle": "3D PRINTING & LASER ENGRAVING",
+    "title": "Your Idea, Made Real",
+    "content": "Lamps, custom gifts, trophies and more, made to order.",
+    "thumb": "/images/products/lamp-pattern.jpg"
+  },
+  {
+    "id": 2,
+    "subtitle": "PERSONALISED GIFTS",
+    "title": "Engraved Glass",
+    "content": "Custom engraving on glass, slate and more.",
+    "thumb": "/images/products/glass.jpg"
+  }
+]

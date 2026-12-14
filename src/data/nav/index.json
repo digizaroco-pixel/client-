@@ -1,0 +1,96 @@
+[
+  {
+    "text": "Home",
+    "link": "/",
+    "submenu": [
+      {
+        "list": [
+          {
+            "text": "Home 1",
+            "link": "/"
+          },
+          {
+            "text": "Home 2",
+            "link": "/home-2"
+          }
+        ]
+      }
+    ],
+    "mega_menu": false
+  },
+  {
+    "text": "About",
+    "link": "/about",
+    "mega_menu": false
+  },
+  {
+    "text": "Products",
+    "link": "/shop",
+    "submenu": [
+      {
+        "list": [
+          {
+            "text": "Lamps & Lighting",
+            "link": "/collection/lamps"
+          },
+          {
+            "text": "Home & Living",
+            "link": "/collection/home"
+          },
+          {
+            "text": "Seasonal",
+            "link": "/collection/seasonal"
+          }
+        ]
+      }
+    ],
+    "mega_menu": false
+  },
+  {
+    "text": "3D Printing",
+    "link": "/shop",
+    "submenu": [
+      {
+        "list": [
+          {
+            "text": "Tools & Storage",
+            "link": "/collection/tools"
+          },
+          {
+            "text": "Kids",
+            "link": "/collection/kids"
+          },
+          {
+            "text": "Phone & Tech",
+            "link": "/collection/tech"
+          }
+        ]
+      }
+    ],
+    "mega_menu": false
+  },
+  {
+    "text": "Personalised",
+    "link": "/shop",
+    "submenu": [
+      {
+        "list": [
+          {
+            "text": "Gifts",
+            "link": "/collection/gifts"
+          },
+          {
+            "text": "Laser Engraving",
+            "link": "/collection/laser"
+          }
+        ]
+      }
+    ],
+    "mega_menu": false
+  },
+  {
+    "text": "Contact",
+    "link": "/contact",
+    "mega_menu": false
+  }
+]
