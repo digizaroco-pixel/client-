@@ -141,8 +141,8 @@ export const PillButton = styled.a`
     background: ${themeGet("colors.primary")};
 
     &:hover {
-      color: ${themeGet("colors.white")};
-      background: ${themeGet("colors.ink")};
+      color: ${themeGet("colors.ink")};
+      background: ${themeGet("colors.white")};
     }
   `}
 
@@ -163,123 +163,216 @@ export const PillButton = styled.a`
 /* ---------- Hero ---------- */
 
 export const HeroWrap = styled.section`
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  height: calc(100vh - 120px);
-  min-height: 600px;
-  max-height: 860px;
-  background: ${themeGet("colors.ink")};
+  position: relative;
+  overflow: hidden;
+  padding: 110px 0 120px;
+  color: ${themeGet("colors.white")};
+  background:
+    radial-gradient(900px 600px at 78% 40%, rgba(201, 164, 106, 0.1), transparent 65%),
+    ${themeGet("colors.ink")};
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
 
   ${devices.md} {
-    grid-template-columns: 1fr;
-    height: auto;
-    max-height: none;
-    min-height: 0;
+    padding: 80px 0 90px;
+  }
+
+  ${devices.sm} {
+    padding: 56px 0 70px;
   }
 `;
 
-export const HeroPanel = styled.a`
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-  padding: 0 56px 64px;
-  color: ${themeGet("colors.white")};
-  isolation: isolate;
+export const HeroContent = styled.div`
+  padding-right: 30px;
 
-  img {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: ${({$focus}) => $focus || "center"};
-    transition: transform 1.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-
-  &:before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.55) 100%);
-  }
-
-  .kicker {
-    display: block;
-    margin-bottom: 14px;
-    color: rgba(255, 255, 255, 0.9);
-    font-family: ${themeGet("fonts.body")};
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-  }
-
-  h1,
-  h2 {
-    max-width: 520px;
-    margin: 0 0 28px;
+  h1 {
+    ${display};
+    margin-bottom: 26px;
     color: ${themeGet("colors.white")};
-    font-family: ${themeGet("fonts.display")}, Georgia, serif;
-    font-size: 54px;
-    font-weight: 400;
+    font-size: 64px;
     line-height: 1.05;
-    letter-spacing: -0.02em;
+
+    em {
+      color: ${themeGet("colors.gold")};
+      font-style: italic;
+      font-weight: 400;
+    }
   }
 
-  .cta {
-    display: inline-block;
-    padding: 16px 30px;
-    color: ${themeGet("colors.ink")};
-    background: ${themeGet("colors.white")};
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    transition: background 0.3s ease, color 0.3s ease;
+  > p {
+    max-width: 500px;
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 17px;
+    line-height: 1.75;
   }
 
-  &:hover {
-    color: ${themeGet("colors.white")};
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
 
-    img {
-      transform: scale(1.03);
+  ${devices.lg} {
+    h1 {
+      font-size: 62px;
+    }
+  }
+
+  ${devices.md} {
+    padding-right: 0;
+    margin-bottom: 60px;
+  }
+
+  ${devices.sm} {
+    h1 {
+      font-size: 44px;
     }
 
-    .cta {
-      color: ${themeGet("colors.white")};
-      background: ${themeGet("colors.ink")};
+    > p {
+      font-size: 15px;
+    }
+  }
+`;
+
+export const HeroTrust = styled.ul`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 48px 0 0;
+  padding: 30px 0 0;
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+    line-height: 1.4;
+
+    svg {
+      flex: 0 0 auto;
+      color: ${themeGet("colors.gold")};
+      font-size: 20px;
+    }
+  }
+`;
+
+export const HeroVisual = styled.div`
+  position: relative;
+  height: 600px;
+
+  .hero-main {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 78%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 220px 220px 24px 24px;
+    box-shadow: 0 40px 90px rgba(0, 0, 0, 0.55);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .hero-card {
+    position: absolute;
+    left: 0;
+    bottom: 54px;
+    width: 46%;
+    padding: 10px;
+    background: ${themeGet("colors.cream")};
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+
+    img {
+      width: 100%;
+      aspect-ratio: 4 / 4.4;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    span {
+      display: block;
+      padding: 12px 6px 4px;
+      color: ${themeGet("colors.heading")};
+      font-size: 13px;
+      font-weight: 600;
+    }
+  }
+
+  .hero-badge {
+    position: absolute;
+    top: 46px;
+    left: 6%;
+    width: 128px;
+    height: 128px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: ${themeGet("colors.ink")};
+    background: ${themeGet("colors.gold")};
+    border-radius: 50%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+
+    strong {
+      ${display};
+      font-size: 34px;
+      line-height: 1;
+    }
+
+    small {
+      margin-top: 6px;
+      padding: 0 14px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1.35;
+      text-transform: uppercase;
     }
   }
 
   ${devices.lg} {
-    padding: 0 40px 48px;
-
-    h1,
-    h2 {
-      font-size: 44px;
-    }
-  }
-
-  ${devices.md} {
-    height: 72vh;
-    min-height: 460px;
+    height: 520px;
   }
 
   ${devices.sm} {
-    padding: 0 24px 36px;
+    height: 440px;
 
-    h1,
-    h2 {
-      font-size: 34px;
-      margin-bottom: 22px;
+    .hero-main {
+      width: 84%;
+      border-radius: 160px 160px 20px 20px;
     }
 
-    & + & {
-      height: 56vh;
-      min-height: 380px;
+    .hero-badge {
+      width: 100px;
+      height: 100px;
+      top: 20px;
+      left: 0;
+
+      strong {
+        font-size: 26px;
+      }
+
+      small {
+        font-size: 8px;
+      }
+    }
+
+    .hero-card {
+      width: 52%;
+      bottom: 24px;
     }
   }
 `;
@@ -288,35 +381,32 @@ export const HeroPanel = styled.a`
 
 export const MarqueeWrap = styled.div`
   overflow: hidden;
-  padding: 16px 0;
-  color: ${themeGet("colors.heading")};
-  background: ${themeGet("colors.white")};
-  border-bottom: 1px solid ${themeGet("colors.sand")};
+  padding: 22px 0;
+  color: ${themeGet("colors.white")};
+  background: ${themeGet("colors.primary")};
 
   .track {
     display: flex;
     width: max-content;
-    animation: ${marquee} 60s linear infinite;
+    animation: ${marquee} 38s linear infinite;
   }
 
   span {
+    ${display};
     display: inline-flex;
     align-items: center;
-    gap: 40px;
-    padding-right: 40px;
-    font-family: ${themeGet("fonts.body")};
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
+    gap: 34px;
+    padding-right: 34px;
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 400;
     white-space: nowrap;
 
     &:after {
-      content: "";
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: ${themeGet("colors.primary")};
+      content: "✦";
+      color: ${themeGet("colors.gold")};
+      font-size: 16px;
+      font-style: normal;
     }
   }
 
