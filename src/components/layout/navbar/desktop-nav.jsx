@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {useRouter} from "next/router";
 import cn from "classnames";
 import navData from "@data/nav";
 import PropTypes from "prop-types";
@@ -7,18 +8,17 @@ import {Container, Col, Row} from "@bootstrap";
 import {NavbarWrap, Nav, NavList, SubMenu} from "./desktop-nav.style";
 import {useTranslate} from "@utils/i18n";
 
-const DesktopNav = ({bg, className}) => {
+const DesktopNav = ({bg, className, inline}) => {
     const t = useTranslate();
+    const router = useRouter();
+    const matches = (link) => link === "/" ? router.pathname === "/" : router.asPath.startsWith(link);
+    const activeIndex = navData.findIndex((navItem) => matches(navItem.link));
 
-    return (
-        <NavbarWrap bg={bg} className={cn(className)}>
-            <Container>
-                <Row>
-                    <Col>
+    const nav = (
                         <Nav>
                             <NavList>
                                 {navData.map((navItem, index) => (
-                                    <li key={index} className={navItem.submenu ? "dropdown" : undefined}>
+                                    <li key={index} className={cn(navItem.submenu && "dropdown", index === activeIndex && "active")}>
                                         <Link href={navItem.link}>
                                             <a>
                                                 {t(navItem.text)}
@@ -41,6 +41,22 @@ const DesktopNav = ({bg, className}) => {
                                 ))}
                             </NavList>
                         </Nav>
+    );
+
+    if (inline) {
+        return (
+            <NavbarWrap bg="transparent" $inline className={cn(className)}>
+                {nav}
+            </NavbarWrap>
+        );
+    }
+
+    return (
+        <NavbarWrap bg={bg} className={cn(className)}>
+            <Container>
+                <Row>
+                    <Col>
+                        {nav}
                     </Col>
                 </Row>
             </Container>
@@ -49,7 +65,8 @@ const DesktopNav = ({bg, className}) => {
 };
 
 DesktopNav.propTypes = {
-    bg: PropTypes.string
+    bg: PropTypes.string,
+    inline: PropTypes.bool
 };
 
 

@@ -7,9 +7,9 @@ const hvrVisible = css`
 `
 
 export const ProductPrice = styled.div`
-  font-size: ${themeGet('fontSizes.body')};
+  font-size: 18px;
   line-height: 1;
-  font-family: ${themeGet('fonts.montserrat')};
+  font-family: ${themeGet('fonts.display')}, Georgia, serif;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -32,8 +32,9 @@ export const ProductPrice = styled.div`
 
 export const ProductTitle = styled.h2`
   font-size: ${themeGet('fontSizes.standard')};
-  font-family: ${themeGet('fonts.montserrat')};
-  font-weight: ${themeGet('fontWeights.medium')};
+  font-family: ${themeGet('fonts.body')};
+  font-weight: 600;
+  letter-spacing: 0;
 
   a {
     text-decoration: none;
@@ -104,10 +105,12 @@ const buttonStyle = css`
     left: 0;
     right: 0;
     opacity: 0;
-    bottom: 20px;
-    height: 45px;
+    bottom: 16px;
+    width: calc(100% - 32px);
+    height: 46px;
     display: block;
-    line-height: 45px;
+    line-height: 46px;
+    border-radius: 999px;
     position: absolute;
     visibility: hidden;
     transform: translateY(20px);
@@ -228,11 +231,12 @@ export const Badge = styled.span`
   font-family: ${themeGet('fonts.body')};
   line-height: 1;
   display: block;
-  padding: 5px 7px;
+  padding: 6px 11px;
   text-align: center;
   text-transform: uppercase;
+  letter-spacing: 0.1em;
   width: auto;
-  border-radius: ${themeGet('radii.sm')};
+  border-radius: 999px;
   color: ${themeGet('colors.white')};
 
   ${devices.xs} {
@@ -301,6 +305,9 @@ export const ProductImage = styled.div`
 export const ProductThumb = styled.figure`
   position: relative;
   overflow: hidden;
+  border-radius: 18px;
+  background: ${themeGet('colors.cream')};
+  transform: translateZ(0);
 `
 
 export const Product = styled.div`
@@ -311,7 +318,7 @@ export const Product = styled.div`
     ${ProductImage} {
       .thumb {
         img {
-          transform: scale(1.1) rotate(3deg);
+          transform: scale(1.06);
         }
 
         &:not(:last-child) {

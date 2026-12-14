@@ -29,7 +29,7 @@ const HeaderBtnStyle = css`
   }
 
   svg {
-    font-size: 24px;
+    font-size: 22px;
     line-height: 1;
   }
 `
@@ -81,8 +81,9 @@ export const HeaderAction = styled.div`
 `
 
 export const HeaderBottomWrap = styled.div`
-  padding: 30px 0;
+  padding: 14px 0;
   position: relative;
+  border-bottom: 1px solid ${themeGet('colors.sand')};
 
   ${devices.md} {
     padding: 15px 0;
@@ -127,6 +128,14 @@ export const HeaderTopWrap = styled.div`
 `
 
 export const HeaderArea = styled.header`
+  @media (min-width: 992px) {
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: saturate(160%) blur(14px);
+  }
+
   ${devices.md} {
     top: 0;
     left: 0;

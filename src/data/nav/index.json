@@ -2,20 +2,6 @@
   {
     "text": "Home",
     "link": "/",
-    "submenu": [
-      {
-        "list": [
-          {
-            "text": "Home 1",
-            "link": "/"
-          },
-          {
-            "text": "Home 2",
-            "link": "/home-2"
-          }
-        ]
-      }
-    ],
     "mega_menu": false
   },
   {
