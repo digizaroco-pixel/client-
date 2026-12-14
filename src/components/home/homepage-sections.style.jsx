@@ -1,126 +1,107 @@
 import styled, {devices, themeGet} from "@styled";
 
 export const PromiseStrip = styled.section`
-  padding: 26px 0;
+  padding: 40px 0;
   background: ${themeGet("colors.white")};
-  border-bottom: 1px solid #ece8e1;
+  border-bottom: 1px solid ${themeGet("colors.sand")};
 `
 
 export const PromiseItem = styled.div`
   display: flex;
   height: 100%;
   align-items: center;
-  padding: 6px 20px;
-
-  &:not(:last-child) {
-    border-right: 1px solid #ece8e1;
-  }
+  padding: 6px 24px;
 
   .promise-icon {
-    width: 44px;
-    height: 44px;
+    width: 56px;
+    height: 56px;
     display: flex;
-    flex: 0 0 44px;
+    flex: 0 0 56px;
     align-items: center;
     justify-content: center;
-    margin-right: 14px;
+    margin-right: 18px;
     color: ${themeGet("colors.primary")};
-    background: #fff5ec;
+    background: ${themeGet("colors.copperLight")};
     border-radius: 50%;
-    font-size: 20px;
+    font-size: 22px;
   }
 
   h3 {
     margin: 0 0 4px;
     color: ${themeGet("colors.heading")};
-    font-size: 14px;
-    font-weight: ${themeGet("fontWeights.subHeading")};
+    font-family: ${themeGet("fonts.display")}, Georgia, serif;
+    font-size: 19px;
+    font-weight: 500;
   }
 
   p {
     margin: 0;
     color: ${themeGet("colors.text")};
-    font-size: 12px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.55;
   }
 
   ${devices.md} {
     padding: 12px 8px;
-    border-right: 0 !important;
   }
 
   ${devices.sm} {
-    justify-content: center;
     padding: 12px 4px;
   }
 `
 
 export const ProcessSection = styled.section`
-  padding: 85px 0;
-  background: linear-gradient(135deg, #f7f3ed 0%, #fbfaf8 100%);
+  padding: 120px 0;
+  background: ${themeGet("colors.white")};
 
   ${devices.sm} {
-    padding: 60px 0;
+    padding: 70px 0;
   }
 `
 
 export const ProcessCard = styled.div`
+  position: relative;
   height: 100%;
-  padding: 28px 26px;
-  background: ${themeGet("colors.white")};
-  border: 1px solid #ece6dc;
-  box-shadow: 0 12px 32px rgba(48, 40, 31, 0.045);
+  padding: 0 26px 0 0;
+
+  &:before {
+    content: "";
+    display: block;
+    height: 1px;
+    margin-bottom: 34px;
+    background: linear-gradient(90deg, ${themeGet("colors.primary")} 0 64px, ${themeGet("colors.sand")} 64px);
+  }
 
   .step-number {
-    display: inline-block;
-    margin-bottom: 20px;
-    color: ${themeGet("colors.primary")};
-    font-size: 13px;
-    font-weight: ${themeGet("fontWeights.heading")};
-    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 18px;
+    color: ${themeGet("colors.sand")};
+    font-family: ${themeGet("fonts.display")}, Georgia, serif;
+    font-size: 72px;
+    font-weight: 400;
+    line-height: 1;
   }
 
   h3 {
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     color: ${themeGet("colors.heading")};
-    font-size: 19px;
-    font-weight: ${themeGet("fontWeights.subHeading")};
+    font-family: ${themeGet("fonts.display")}, Georgia, serif;
+    font-size: 26px;
+    font-weight: 500;
   }
 
   p {
     margin: 0;
     color: ${themeGet("colors.text")};
-    font-size: 14px;
-    line-height: 1.7;
-  }
-`
-
-export const ProjectCallout = styled.div`
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  margin-top: 42px;
-  padding: 28px 32px;
-  color: ${themeGet("colors.white")};
-  background: #292b2d;
-
-  h3 {
-    margin-bottom: 5px;
-    color: inherit;
-    font-size: 20px;
-    font-weight: ${themeGet("fontWeights.subHeading")};
-  }
-
-  p {
-    margin: 0;
-    color: rgba(255, 255, 255, 0.78);
-    font-size: 14px;
+    font-size: 15px;
+    line-height: 1.75;
   }
 
   ${devices.sm} {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 24px;
+    padding: 0;
+
+    .step-number {
+      font-size: 54px;
+    }
   }
 `

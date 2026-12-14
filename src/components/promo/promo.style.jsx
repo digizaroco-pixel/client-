@@ -1,11 +1,13 @@
 import styled, {css, devices, themeGet} from "@styled";
 
 export const PromoTitle = styled.h3`
-  font-size: 26px;
-  line-height: 1.2;
-  margin-bottom: 10px;
+  font-size: 30px;
+  line-height: 1.15;
+  margin-bottom: 12px;
   color: ${themeGet('colors.heading')};
-  font-weight: ${themeGet('fontWeights.subHeading')};
+  font-family: ${themeGet('fonts.display')}, Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
 
   ${devices.xs} {
     font-size: 22px;
@@ -64,6 +66,12 @@ export const PromoItem = styled.a`
   overflow: hidden;
   position: relative;
   margin-top: 30px;
+  border-radius: 22px;
+  transform: translateZ(0);
+
+  &:hover img {
+    transform: scale(1.05);
+  }
 
   figure {
     margin: 0;
@@ -71,6 +79,6 @@ export const PromoItem = styled.a`
 
   img {
     width: 100%;
-    transition: ${themeGet('transition')};
+    transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 `

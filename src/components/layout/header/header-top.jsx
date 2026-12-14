@@ -15,13 +15,13 @@ const HeaderTop = ({className}) => {
         <HeaderTopWrap className={cn(className)}>
             <Container>
                 <Row>
-                    <Col md={5} lg={3} className="text-center text-md-left">
+                    <Col md={8} className="text-center text-md-left d-flex align-items-center justify-content-center justify-content-md-start">
                         <HeaderTopMessage>
                             {t("3D printing and laser engraving from Vaterstetten near Munich")}
                         </HeaderTopMessage>
                     </Col>
 
-                    <Col md={7} lg={9}>
+                    <Col md={4}>
                         <HeaderTopSetLanCurr className="mt-2 mt-md-0">
                             <Dropdown heading={router.locale === "en" ? "English" : "Deutsch"} align="left">
                                 <DropdownItem tag="li">

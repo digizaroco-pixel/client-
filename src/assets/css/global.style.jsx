@@ -46,6 +46,22 @@ export const GlobalStyle = createGlobalStyle`
     font-family: ${themeGet("fonts.heading")};
   }
 
+  h1,
+  h2 {
+    font-family: ${themeGet("fonts.display")}, Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    color: ${themeGet("colors.white")};
+    background: ${themeGet("colors.primary")};
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
   a,
   button {
     border: 0;

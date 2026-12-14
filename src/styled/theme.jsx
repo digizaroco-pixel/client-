@@ -2,8 +2,8 @@ const breakpoints = ["576px", "768px", "992px", "1200px", "1400px"];
 
 export const theme = {
     colors: {
-        primary: "#ff7004",
-        secondary: "#2f333a",
+        primary: "#a85a24",
+        secondary: "#1c1916",
         success: "#10b759",
         info: "#00b8d4",
         warning: "#ffc107",
@@ -13,11 +13,11 @@ export const theme = {
         dark: "#3b4863",
         dark2: "#191919",
         darkgray: "#999999",
-        text: "#474747",
+        text: "#4d463f",
         text2: "#1b2e4b",
         text3: "#8392a5",
         text4: "#c0ccda",
-        heading: "#212121",
+        heading: "#1c1916",
         link: "#001737",
         borderDark: "#43474e",
         borderLight: "#ebebeb",
@@ -59,11 +59,17 @@ export const theme = {
         instagram: "#B23A94",
         css3: "#0277BD",
         html5: "#E44D26",
-        javascript: "#F9DC3D"
+        javascript: "#F9DC3D",
+        ink: "#151311",
+        cream: "#f6f1ea",
+        sand: "#ebe2d5",
+        gold: "#c9a46a",
+        copperLight: "#f4e6da"
     },
     fonts: {
         body: 'Open Sans',
         heading: 'Raleway',
+        display: 'Fraunces',
         montserrat: 'Montserrat',
     },
     fontSizes: {

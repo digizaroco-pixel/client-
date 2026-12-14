@@ -26,6 +26,10 @@ import "@fontsource/open-sans/600.css";
 import "@fontsource/open-sans/700.css";
 import "@fontsource/montserrat";
 import "@fontsource/montserrat/500.css";
+import "@fontsource/fraunces/400.css";
+import "@fontsource/fraunces/500.css";
+import "@fontsource/fraunces/600.css";
+import "@fontsource/fraunces/400-italic.css";
 
 // Customize Bootstrap
 const themeBootstrap = {

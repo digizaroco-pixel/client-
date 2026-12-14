@@ -3,16 +3,24 @@ import Layout from "@components/layout";
 import settings from "@data/settings.json";
 import LatestBlog from "@components/blog/posts";
 import Promotions from "@components/promotions";
-import Categories from "@components/categories";
-import sliderData from "@data/slider/home-1.json";
 import {ProductsTab} from "@components/product/feed";
-import {SliderOne as Slider} from "@components/slider";
 import {client, blogsQuery, productsQuery, collectionsQuery} from "@graphql";
 import {getLocalCollections, getLocalProductEdges, getLocalProducts, hasShopifyCredentials} from "@utils/local-products";
 import {useTranslate} from "@utils/i18n";
 import {HomePromises, HomeProcess} from "@components/home/homepage-sections";
+import {
+    HomeAudiences,
+    HomeCollections,
+    HomeFaq,
+    HomeFinalCta,
+    HomeHero,
+    HomeMarquee,
+    HomeServices,
+    HomeSpotlight,
+    HomeWorkshop
+} from "@components/home/premium-sections";
 
-const Home = ({blogs, products, collections}) => {
+const Home = ({blogs, products}) => {
     const t = useTranslate();
 
     return (
@@ -22,17 +30,31 @@ const Home = ({blogs, products, collections}) => {
                 <meta name="description" content={t(settings?.description)}/>
             </Head>
 
-            <Slider animate={true} data={sliderData}/>
+            <HomeHero/>
+
+            <HomeMarquee/>
 
             <HomePromises/>
 
-            <Categories categories={collections}/>
+            <HomeCollections/>
 
             <ProductsTab products={products} limit={8}/>
+
+            <HomeSpotlight products={products}/>
+
+            <HomeServices/>
+
+            <HomeAudiences/>
 
             <Promotions/>
 
             <HomeProcess/>
+
+            <HomeWorkshop/>
+
+            <HomeFaq/>
+
+            <HomeFinalCta/>
 
             <LatestBlog posts={blogs} pt={[60, 60, 100]}/>
         </Layout>
