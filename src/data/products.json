@@ -51,6 +51,42 @@
     "img": "lamp-stand"
   },
   {
+    "id": "floor-lamp-rosewood",
+    "cat": "lamps home",
+    "tag": "3D PRINT",
+    "n_en": "Rosewood floor lamp",
+    "n_de": "Stehlampe in Rosenholz",
+    "d_en": "Elegant lamp with a slim four-leg stand and a soft fabric-look shade. Height 56 cm, diameter 23 cm. Runs on 12 V, power supply included. Colour: rosewood.",
+    "d_de": "Elegante Lampe mit schlankem Vierbein-Gestell und weichem Schirm in Stoffoptik. Höhe 56 cm, Durchmesser 23 cm. Betrieb mit 12 V, Netzteil inklusive. Farbe: Rosenholz.",
+    "variants": [
+      {
+        "en": "56 cm × 23 cm, incl. 12 V power supply",
+        "de": "56 cm × 23 cm, inkl. 12-V-Netzteil",
+        "p": 130
+      }
+    ],
+    "text": false,
+    "emo": "💡"
+  },
+  {
+    "id": "flame-lamp",
+    "cat": "lamps home gifts",
+    "tag": "3D PRINT",
+    "n_en": "Flame lamp",
+    "n_de": "Flammenlampe",
+    "d_en": "Teardrop-shaped lamp in copper look with a warm flickering flame light inside. A cosy eye-catcher for shelves and sideboards.",
+    "d_de": "Lampe in Tropfenform mit Kupferoptik und warmem, flackerndem Flammenlicht im Inneren. Ein gemütlicher Blickfang für Regal und Sideboard.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 39
+      }
+    ],
+    "text": false,
+    "emo": "🔥"
+  },
+  {
     "id": "trophy",
     "cat": "club gifts business",
     "tag": "3D PRINT",
@@ -776,5 +812,164 @@
     ],
     "text": false,
     "emo": "🪙"
+  },
+  {
+    "id": "owl",
+    "cat": "garden home gifts",
+    "tag": "3D PRINT",
+    "n_en": "Eagle owl figure",
+    "n_de": "Uhu-Figur",
+    "d_en": "Lifelike, hand-painted owl figure. Decoration for home and garden and a natural way to keep pigeons away.",
+    "d_de": "Naturgetreue, handbemalte Uhu-Figur. Deko für Haus und Garten und hält auf natürliche Weise Tauben fern.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 35
+      }
+    ],
+    "text": false,
+    "emo": "🦉"
+  },
+  {
+    "id": "witch",
+    "cat": "seasonal gifts",
+    "tag": "3D PRINT",
+    "n_en": "Witch on a broom figure",
+    "n_de": "Hexe auf dem Besen",
+    "d_en": "Detailed witch figure flying on her broom, in shiny red. Great for Halloween, Walpurgis Night or as a collector's piece.",
+    "d_de": "Detailreiche Hexenfigur auf ihrem Besen, in glänzendem Rot. Ideal für Halloween, Walpurgisnacht oder als Sammlerstück.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 29
+      }
+    ],
+    "text": false,
+    "emo": "🧹"
+  },
+  {
+    "id": "weathervane",
+    "cat": "garden seasonal home",
+    "tag": "3D PRINT",
+    "n_en": "Witch weathervane",
+    "n_de": "Hexen-Wetterfahne",
+    "d_en": "Weathervane with a flying witch and compass letters, for pole or roof. Weather-resistant print, colours of your choice.",
+    "d_de": "Wetterfahne mit fliegender Hexe und Himmelsrichtungen, für Mast oder Dach. Wetterfester Druck, Farben nach Wunsch.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 69
+      }
+    ],
+    "text": false,
+    "emo": "🌬️"
+  },
+  {
+    "id": "chessboard",
+    "cat": "games gifts home",
+    "tag": "3D PRINT",
+    "n_en": "Chessboard",
+    "n_de": "Schachbrett",
+    "d_en": "Chessboard with a framed edge in two contrasting colours, here copper and silver. Your colour combination on request.",
+    "d_de": "Schachbrett mit Rahmen in zwei Kontrastfarben, hier Kupfer und Silber. Ihre Farbkombination auf Wunsch.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 49
+      }
+    ],
+    "text": false,
+    "emo": "♟️"
+  },
+  {
+    "id": "letters",
+    "cat": "home gifts wedding",
+    "tag": "3D PRINT",
+    "n_en": "3D deco letters",
+    "n_de": "3D-Deko-Buchstaben",
+    "d_en": "Free-standing initials or whole names in a script font. Perfect for weddings, kids' rooms and shelves.",
+    "d_de": "Freistehende Initialen oder ganze Namen in Schreibschrift. Perfekt für Hochzeiten, Kinderzimmer und Regale.",
+    "variants": [
+      {
+        "en": "1 letter",
+        "de": "1 Buchstabe",
+        "p": 9
+      },
+      {
+        "en": "Name up to 5 letters",
+        "de": "Name bis 5 Buchstaben",
+        "p": 39
+      }
+    ],
+    "text": true,
+    "emo": "🔠"
+  },
+  {
+    "id": "bins",
+    "cat": "tools home",
+    "tag": "3D PRINT",
+    "n_en": "Modular storage bins",
+    "n_de": "Modulare Sortierboxen",
+    "d_en": "Stackable bins in different sizes for drawers, workshop and craft room. Mix and match colours.",
+    "d_de": "Stapelbare Boxen in verschiedenen Größen für Schublade, Werkstatt und Bastelraum. Farben frei kombinierbar.",
+    "variants": [
+      {
+        "en": "Set of 10",
+        "de": "10er-Set",
+        "p": 19
+      },
+      {
+        "en": "Set of 25",
+        "de": "25er-Set",
+        "p": 39
+      }
+    ],
+    "text": false,
+    "emo": "📦"
+  },
+  {
+    "id": "organiser-case",
+    "cat": "tools",
+    "tag": "3D PRINT",
+    "n_en": "Assortment case with inserts",
+    "n_de": "Sortimentskoffer mit Einsätzen",
+    "d_en": "Sturdy case with handle and removable inserts for screws, small parts and beads. Layout and colours on request.",
+    "d_de": "Robuster Koffer mit Griff und herausnehmbaren Einsätzen für Schrauben, Kleinteile und Perlen. Aufteilung und Farben nach Wunsch.",
+    "variants": [
+      {
+        "en": "Standard",
+        "de": "Standard",
+        "p": 45
+      }
+    ],
+    "text": false,
+    "emo": "🧰"
+  },
+  {
+    "id": "cutting-board",
+    "cat": "laser gifts home",
+    "tag": "LASER",
+    "n_en": "Engraved cutting & serving board",
+    "n_de": "Gravierte Schneide- & Servierbretter",
+    "d_en": "Wooden boards laser-engraved with your name, family motif or logo. Great as a gift or for your kitchen.",
+    "d_de": "Holzbretter, lasergraviert mit Ihrem Namen, Familienmotiv oder Logo. Ideal als Geschenk oder für die eigene Küche.",
+    "variants": [
+      {
+        "en": "Small",
+        "de": "Klein",
+        "p": 19
+      },
+      {
+        "en": "Large",
+        "de": "Groß",
+        "p": 29
+      }
+    ],
+    "text": true,
+    "emo": "🪵"
   }
 ]
